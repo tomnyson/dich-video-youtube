@@ -1,0 +1,247 @@
+# Forex terms kept in English (verbatim) in the Vietnamese translation.
+# One term per line, matched case-insensitively on whole words.
+# A line starting with "!" is an exception phrase: terms inside it are NOT protected
+# (e.g. "a lot of" is ordinary English, not a trading lot). Put [brackets] around the
+# part to block when only part of the phrase is ordinary English:
+# "![quote] currency pairs" (the verb "quote") still protects "currency pairs".
+# Currency pairs (EURUSD, EUR/USD, XAUUSD...) are protected automatically.
+
+!a lot of
+!quite a lot
+!a lot more
+!lots of
+!a whole lot
+!support the channel
+!support this channel
+!support us
+!support me
+!support my
+!margin of error
+![quote] currency pairs
+![quote] currency pair
+
+forex
+fx
+pip
+pips
+pipette
+pipettes
+lot
+lots
+lot size
+standard lot
+mini lot
+micro lot
+nano lot
+leverage
+margin
+free margin
+used margin
+margin level
+margin call
+stop out
+spread
+spreads
+commission
+swap
+rollover
+slippage
+liquidity
+volatility
+broker
+brokers
+ECN
+STP
+market maker
+prop firm
+funded account
+stop loss
+stop losses
+SL
+take profit
+TP
+trailing stop
+break even
+breakeven
+risk reward
+risk-to-reward
+risk to reward
+R:R
+RR
+drawdown
+equity
+long position
+short position
+go long
+go short
+buy order
+sell order
+buy limit
+sell limit
+buy stop
+sell stop
+pending order
+market order
+limit order
+stop order
+bid
+ask
+bid price
+ask price
+base currency
+quote currency
+counter currency
+fractional pip
+currency pair
+currency pairs
+major pairs
+minor pairs
+exotic pairs
+majors
+cross pairs
+hedging
+hedge
+scalping
+scalper
+day trading
+swing trading
+position trading
+trader
+traders
+trading plan
+trading journal
+backtest
+backtesting
+forward test
+price action
+trend
+trends
+uptrend
+downtrend
+sideways
+ranging
+trendline
+trend line
+support
+resistance
+support and resistance
+breakout
+fakeout
+false breakout
+pullback
+retracement
+retest
+reversal
+consolidation
+higher high
+higher highs
+higher low
+higher lows
+lower high
+lower highs
+lower low
+lower lows
+swing high
+swing low
+market structure
+break of structure
+BOS
+change of character
+CHoCH
+order block
+order blocks
+fair value gap
+FVG
+imbalance
+liquidity grab
+liquidity sweep
+stop hunt
+supply and demand
+supply zone
+demand zone
+smart money
+smart money concepts
+SMC
+ICT
+Wyckoff
+Elliott Wave
+candlestick
+candlesticks
+candle
+candles
+wick
+doji
+hammer
+shooting star
+engulfing
+bullish engulfing
+bearish engulfing
+pin bar
+inside bar
+bullish
+bearish
+Fibonacci
+Fibonacci retracement
+moving average
+moving averages
+MA
+EMA
+SMA
+RSI
+MACD
+Bollinger Bands
+stochastic
+ATR
+ADX
+VWAP
+pivot point
+pivot points
+divergence
+overbought
+oversold
+indicator
+indicators
+oscillator
+timeframe
+timeframes
+time frame
+M1
+M5
+M15
+M30
+H1
+H4
+D1
+W1
+higher timeframe
+lower timeframe
+entry
+setup
+confluence
+London session
+New York session
+Asian session
+Tokyo session
+NFP
+CPI
+PPI
+FOMC
+Fed
+ECB
+BOE
+BOJ
+GDP
+PMI
+interest rate
+MetaTrader
+MetaTrader 4
+MetaTrader 5
+MT4
+MT5
+cTrader
+TradingView
+Expert Advisor
+EA
+copy trading
+demo account
+live account
