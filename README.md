@@ -77,3 +77,4 @@ Dịch xong, tool giải phóng model khỏi GPU trước khi lồng tiếng. N�
 
 - Video phải có phụ đề tiếng Anh, kể cả phụ đề tự động. Hầu hết video tiếng Anh đều có.
 - Chất lượng dịch phụ thuộc model local. `gemma3:12b` tốt hơn rõ rệt so với `qwen2.5:7b`.
+# dich-video-youtube
